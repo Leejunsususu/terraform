@@ -1,0 +1,3 @@
+# 이 파일을 terraform.tfvars로 복사한 뒤 본인 값으로 바꾼다.
+github_repository = "Leejunsususu/terraform"
+github_branch     = "main"
